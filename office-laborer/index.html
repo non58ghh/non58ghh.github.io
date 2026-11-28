@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Office Laborer — AI for contractor paperwork</title>
+<meta name="description" content="Office Laborer reads your invoices, builds your WH-347 certified payroll and checks the numbers against the field. Built by Wyatte Jerry on top of QuickBooks Online and Raken.">
+<meta property="og:title" content="Office Laborer — the paperwork side of the job site">
+<meta property="og:description" content="AI for contractor invoices and certified payroll. Nothing goes out until a person approves it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://non58ghh.github.io/office-laborer/">
+<meta property="og:image" content="https://non58ghh.github.io/img/jobsite-hero.webp">
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Archivo (SIL Open Font License, see /fonts/OFL.txt), served from this site */
+@font-face{font-family:'Archivo';font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(/fonts/archivo-latin.woff2) format('woff2')}
+body{margin:0}
+html{scroll-behavior:smooth}
+a:hover{text-decoration:underline !important;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #0a0a0a;outline-offset:2px}
+header a:focus-visible,#tester a:focus-visible{outline-color:#ffffff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="container-type: inline-size; width: 100%; background: #ffffff; color: #0a0a0a; font-family: 'Archivo', Arial, system-ui, sans-serif; font-size: 16px; line-height: 1.4">
+
+<!-- HERO -->
+<header style="background: #0a0a0a; color: #ffffff; position: relative; overflow: hidden">
+  <img src="/img/jobsite-hero.webp" width="2000" height="1126" fetchpriority="high" alt="Black and white photo of a jobsite at dusk: tower cranes over poured foundations and rebar" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% center; display: block">
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(10, 10, 10, 0.35)"></div>
+  <nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; border-bottom: 1px solid #333333; position: relative; z-index: 2">
+    <a href="#top" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 16px">Office Laborer</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; font-size: 14px">
+      <a href="#modules" style="color: #ffffff; text-decoration: none; padding: 12px 0">Modules</a>
+      <a href="#fit" style="color: #ffffff; text-decoration: none; padding: 12px 0">How it fits</a>
+      <a href="#why" style="color: #ffffff; text-decoration: none; padding: 12px 0">Why I built it</a>
+      <a href="/" style="color: #ffffff; text-decoration: none; padding: 12px 0">Portfolio</a>
+      <a href="mailto:wyattej79@gmail.com?subject=Office%20Laborer%20tester" style="color: #0a0a0a; background: #ffffff; text-decoration: none; font-weight: 600; padding: 12px 16px">Become a tester</a>
+    </div>
+  </nav>
+  <div id="top" style="max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; align-items: stretch; position: relative">
+    <div style="flex: 1 1 auto; min-width: 0; max-width: 820px; padding: 96px 0 120px; position: relative; z-index: 2; display: flex; flex-direction: column; gap: 28px">
+      <p style="margin: 0; font-size: 14px; color: #d9d9d9">Office Laborer · built by Wyatte Jerry, Ortonville, Michigan</p>
+      <h1 style="margin: 0; font-weight: 800; font-stretch: 125%; text-transform: uppercase; font-size: clamp(44px, 5.6cqi, 88px); line-height: 0.92; letter-spacing: -0.02em">The paperwork side of the job site.</h1>
+      <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.5; color: #ffffff">AI that reads your invoices, builds your certified payroll and checks the numbers against what actually happened in the field. It works on top of QuickBooks Online and Raken. Nothing goes out until a person approves it.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <a href="mailto:wyattej79@gmail.com?subject=Office%20Laborer%20tester" style="background: #ffffff; color: #0a0a0a; text-decoration: none; font-weight: 600; padding: 14px 22px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Become a tester</a>
+        <a href="#modules" style="border: 1px solid #ffffff; color: #ffffff; text-decoration: none; font-weight: 600; padding: 14px 22px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">See the modules</a>
+      </div>
+      <dl style="margin: 16px 0 0; padding-top: 16px; border-top: 2px solid #ffffff; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 12px; max-width: 680px">
+        <div><dt style="font-size: 13px; color: #d9d9d9">Modules working</dt><dd style="margin: 4px 0 0; font-weight: 600; font-variant-numeric: tabular-nums">2</dd></div>
+        <div><dt style="font-size: 13px; color: #d9d9d9">In development</dt><dd style="margin: 4px 0 0; font-weight: 600; font-variant-numeric: tabular-nums">3</dd></div>
+        <div><dt style="font-size: 13px; color: #d9d9d9">Years in heavy civil</dt><dd style="margin: 4px 0 0; font-weight: 600; font-variant-numeric: tabular-nums">10</dd></div>
+        <div><dt style="font-size: 13px; color: #d9d9d9">Sent without approval</dt><dd style="margin: 4px 0 0; font-weight: 600; font-variant-numeric: tabular-nums">Never</dd></div>
+      </dl>
+    </div>
+    <p style="position: absolute; right: 24px; bottom: 12px; margin: 0; font-size: 12px; color: #d9d9d9; z-index: 2">Stock photo, Unsplash</p>
+  </div>
+</header>
+<main>
+
+<!-- WHY -->
+<section id="why" style="max-width: 1280px; margin: 0 auto; padding: 72px 24px 24px; display: flex; flex-wrap: wrap; gap: 24px 64px">
+  <h2 style="flex: 1 1 280px; margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2">Why I built it</h2>
+  <div style="flex: 999 1 560px; min-width: 0; border-top: 2px solid #0a0a0a; padding-top: 16px; display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+    <p style="margin: 0; font-size: 20px; line-height: 1.45">I spent ten years in heavy civil: pipe and site work, then bridge decks on an epoxy overlay crew, from I-75 and I-696 here in Michigan to I-95 in Florida.</p>
+    <p style="margin: 0; color: #595959">Every job I worked came down to paperwork at the end of the week. Invoices got paid without anyone checking them against the tickets. Certified payroll got rebuilt by hand from the daily logs. Office Laborer is the office crew I wish those jobs had: it does the reading, matching and filling in, and leaves the decisions to the person who signs.</p>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section id="modules" style="max-width: 1280px; margin: 0 auto; padding: 56px 24px 24px">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; border-bottom: 2px solid #0a0a0a; padding-bottom: 12px">
+    <h2 style="margin: 0; font-weight: 800; font-stretch: 125%; text-transform: uppercase; font-size: clamp(32px, 4.4cqi, 64px); line-height: 0.95">Modules</h2>
+    <p style="margin: 0; font-size: 14px; color: #595959">Screens below use sample data with made-up names.</p>
+  </div>
+
+  <!-- Module 1: Invoice check -->
+  <article style="display: flex; flex-wrap: wrap; gap: 32px 56px; padding: 40px 0; border-bottom: 1px solid #d9d9d9">
+    <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+      <p style="margin: 0; font-size: 13px; color: #595959">01 · Working</p>
+      <h3 style="margin: 0; font-size: 28px; font-weight: 600; line-height: 1.15">Invoice check</h3>
+      <p style="margin: 0">Vendors email invoices to one address. Office Laborer reads each one and matches every line to the tickets and bills of lading your crews upload, so you catch the wrong invoice before you pay it.</p>
+      <ul style="margin: 8px 0 0; padding: 0; list-style: none; border-top: 1px solid #d9d9d9">
+        <li style="padding: 10px 0; border-bottom: 1px solid #d9d9d9">Reads PDFs and scans from the AP inbox</li>
+        <li style="padding: 10px 0; border-bottom: 1px solid #d9d9d9">Matches lines to tickets by number, date and quantity</li>
+        <li style="padding: 10px 0; border-bottom: 1px solid #d9d9d9">Holds payment on anything billed but not received</li>
+      </ul>
+    </div>
+    <div role="img" aria-label="Sample invoice check screen" style="flex: 999 1 640px; min-width: 0; border: 1px solid #0a0a0a; background: #ffffff">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding: 12px 20px; border-bottom: 1px solid #d9d9d9; font-size: 14px">
+        <span style="font-weight: 600">Office Laborer</span>
+        <span style="display: flex; gap: 20px"><span>Home</span><span style="font-weight: 600; border-bottom: 2px solid #0a0a0a">Invoices</span><span>Payroll</span><span>Jobs</span></span>
+      </div>
+      <div style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+        <div>
+          <p style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2">Invoice 4471 · Example Aggregate Supply</p>
+          <p style="margin: 4px 0 0; font-size: 14px; color: #595959">Read from the AP inbox Thu Nov 26 · 1 line has no ticket</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; border-top: 2px solid #0a0a0a; border-bottom: 1px solid #d9d9d9; padding: 10px 0">
+          <div><div style="font-size: 13px; color: #595959">Billed</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">$18,432.50</div></div>
+          <div><div style="font-size: 13px; color: #595959">Matched to tickets</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">$16,970.00</div></div>
+          <div><div style="font-size: 13px; color: #595959">Difference</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px">$1,462.50</div></div>
+          <div><div style="font-size: 13px; color: #595959">Tickets found</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">11 of 12</div></div>
+        </div>
+        <div>
+          <p style="margin: 0 0 8px; font-weight: 600">Lines</p>
+          <div style="overflow-x: auto">
+            <table style="width: 100%; min-width: 560px; border-collapse: collapse; font-variant-numeric: tabular-nums">
+              <thead><tr style="font-size: 13px; color: #595959; text-align: left">
+                <th style="font-weight: 400; padding: 6px 8px 6px 0">Ticket</th><th style="font-weight: 400; padding: 6px 8px">Date</th><th style="font-weight: 400; padding: 6px 8px">Item</th><th style="font-weight: 400; padding: 6px 8px; text-align: right">Tons billed</th><th style="font-weight: 400; padding: 6px 8px; text-align: right">On ticket</th><th style="font-weight: 400; padding: 6px 0 6px 8px; text-align: right">Amount</th>
+              </tr></thead>
+              <tbody>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">20811</td><td style="padding: 8px">Tue Nov 17</td><td style="padding: 8px">21AA limestone</td><td style="padding: 8px; text-align: right">24.0</td><td style="padding: 8px; text-align: right">24.0</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,800.00</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">20812</td><td style="padding: 8px">Tue Nov 17</td><td style="padding: 8px">21AA limestone</td><td style="padding: 8px; text-align: right">23.6</td><td style="padding: 8px; text-align: right">23.6</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,770.00</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9; background: #f0f0f0; font-weight: 600"><td style="padding: 8px 8px 8px 6px">20817</td><td style="padding: 8px">Wed Nov 18</td><td style="padding: 8px">21AA limestone</td><td style="padding: 8px; text-align: right">19.5</td><td style="padding: 8px; text-align: right">No ticket</td><td style="padding: 8px 6px 8px 8px; text-align: right">$1,462.50</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">20820</td><td style="padding: 8px">Thu Nov 19</td><td style="padding: 8px">21AA limestone</td><td style="padding: 8px; text-align: right">22.8</td><td style="padding: 8px; text-align: right">22.8</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,710.00</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9; border-bottom: 1px solid #d9d9d9; color: #595959"><td colspan="5" style="padding: 8px 8px 8px 0">8 more lines, all matched</td><td style="padding: 8px 0 8px 8px; text-align: right">$11,690.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div style="background: #f0f0f0; padding: 14px 16px">
+          <p style="margin: 0; font-weight: 600">Waiting on ticket 20817</p>
+          <p style="margin: 4px 0 0; color: #595959">It is billed, but no one has uploaded it from the Wed Nov 18 pour. Ask the crew lead for it, or dispute the line with the vendor.</p>
+        </div>
+        <div>
+          <span style="display: flex; align-items: center; justify-content: center; min-height: 48px; background: #f0f0f0; border: 1px solid #595959; color: #595959; font-weight: 600">Approve for payment</span>
+          <p style="margin: 6px 0 0; font-size: 14px; color: #595959">Held until ticket 20817 is uploaded or the line is disputed.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Module 2: Certified payroll -->
+  <article style="display: flex; flex-wrap: wrap; gap: 32px 56px; padding: 40px 0; border-bottom: 1px solid #d9d9d9">
+    <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+      <p style="margin: 0; font-size: 13px; color: #595959">02 · Working</p>
+      <h3 style="margin: 0; font-size: 28px; font-weight: 600; line-height: 1.15">WH-347 certified payroll</h3>
+      <p style="margin: 0">Hours your crews already enter in Raken become the weekly WH-347, filled in line by line with classifications, rates and fringes. You review it, approve it, and it goes out.</p>
+      <ul style="margin: 8px 0 0; padding: 0; list-style: none; border-top: 1px solid #d9d9d9">
+        <li style="padding: 10px 0; border-bottom: 1px solid #d9d9d9">Pulls the week's hours from Raken time entries</li>
+        <li style="padding: 10px 0; border-bottom: 1px solid #d9d9d9">Fills every worker's line on the federal form</li>
+        <li style="padding: 10px 0; border-bottom: 1px solid #d9d9d9">Keeps an approval record for every week sent</li>
+      </ul>
+    </div>
+    <div role="img" aria-label="Sample certified payroll screen" style="flex: 999 1 640px; min-width: 0; border: 1px solid #0a0a0a; background: #ffffff">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding: 12px 20px; border-bottom: 1px solid #d9d9d9; font-size: 14px">
+        <span style="font-weight: 600">Office Laborer</span>
+        <span style="display: flex; gap: 20px"><span>Home</span><span>Invoices</span><span style="font-weight: 600; border-bottom: 2px solid #0a0a0a">Payroll</span><span>Jobs</span></span>
+      </div>
+      <div style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+        <div>
+          <p style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2">Week ending Sat Nov 21 · Job 2614</p>
+          <p style="margin: 4px 0 0; font-size: 14px; color: #595959">Built from Raken hours · Ready for your review</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; border-top: 2px solid #0a0a0a; border-bottom: 1px solid #d9d9d9; padding: 10px 0">
+          <div><div style="font-size: 13px; color: #595959">Workers</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">9</div></div>
+          <div><div style="font-size: 13px; color: #595959">Hours</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">362.0</div></div>
+          <div><div style="font-size: 13px; color: #595959">Gross wages</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">$11,504.30</div></div>
+          <div><div style="font-size: 13px; color: #595959">Due to the GC</div><div style="margin-top: 4px; font-weight: 600; font-variant-numeric: tabular-nums">Wed Nov 25</div></div>
+        </div>
+        <div>
+          <p style="margin: 0 0 8px; font-weight: 600">Workers</p>
+          <div style="overflow-x: auto">
+            <table style="width: 100%; min-width: 560px; border-collapse: collapse; font-variant-numeric: tabular-nums">
+              <thead><tr style="font-size: 13px; color: #595959; text-align: left">
+                <th style="font-weight: 400; padding: 6px 8px 6px 0">Worker</th><th style="font-weight: 400; padding: 6px 8px">Classification</th><th style="font-weight: 400; padding: 6px 8px; text-align: right">Hours</th><th style="font-weight: 400; padding: 6px 8px; text-align: right">Rate</th><th style="font-weight: 400; padding: 6px 8px; text-align: right">Fringe</th><th style="font-weight: 400; padding: 6px 0 6px 8px; text-align: right">Gross</th>
+              </tr></thead>
+              <tbody>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">Pat Example</td><td style="padding: 8px">Operator, class 1</td><td style="padding: 8px; text-align: right">40.0</td><td style="padding: 8px; text-align: right">$38.72</td><td style="padding: 8px; text-align: right">$22.41</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,548.80</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">Sam Sample</td><td style="padding: 8px">Laborer</td><td style="padding: 8px; text-align: right">40.0</td><td style="padding: 8px; text-align: right">$29.65</td><td style="padding: 8px; text-align: right">$18.30</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,186.00</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">Lee Placeholder</td><td style="padding: 8px">Laborer</td><td style="padding: 8px; text-align: right">38.0</td><td style="padding: 8px; text-align: right">$29.65</td><td style="padding: 8px; text-align: right">$18.30</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,126.70</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9"><td style="padding: 8px 8px 8px 0">Jo Demo</td><td style="padding: 8px">Truck driver</td><td style="padding: 8px; text-align: right">36.0</td><td style="padding: 8px; text-align: right">$31.10</td><td style="padding: 8px; text-align: right">$19.85</td><td style="padding: 8px 0 8px 8px; text-align: right">$1,119.60</td></tr>
+                <tr style="border-top: 1px solid #d9d9d9; border-bottom: 1px solid #d9d9d9; color: #595959"><td colspan="2" style="padding: 8px 8px 8px 0">5 more workers</td><td style="padding: 8px; text-align: right">208.0</td><td colspan="2" style="padding: 8px"></td><td style="padding: 8px 0 8px 8px; text-align: right">$6,523.20</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p style="margin: 0; display: flex; gap: 10px; align-items: baseline"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border: 2px solid #0a0a0a; box-sizing: border-box; transform: translateY(-1px)"></span><span>Every line comes from Raken time entries. Nothing is sent until you approve it.</span></p>
+        <span style="display: flex; align-items: center; justify-content: center; min-height: 48px; background: #0a0a0a; color: #ffffff; font-weight: 600">Approve and send to the GC</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- In development -->
+  <div style="display: flex; flex-wrap: wrap; gap: 16px 56px; padding: 40px 0 0">
+    <div style="flex: 1 1 300px">
+      <p style="margin: 0; font-size: 13px; color: #595959">03 – 05 · In development</p>
+      <h3 style="margin: 8px 0 0; font-size: 28px; font-weight: 600; line-height: 1.15">What comes next</h3>
+    </div>
+    <ol style="flex: 999 1 640px; min-width: 0; margin: 0; padding: 0; list-style: none; border-top: 2px solid #0a0a0a">
+      <li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid #d9d9d9"><span style="flex: 1 1 240px; font-weight: 600">Wage determinations</span><span style="flex: 999 1 320px">Maps each worker's classification to the right rate in the job's wage determination, so the payroll is right before it is built.</span></li>
+      <li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid #d9d9d9"><span style="flex: 1 1 240px; font-weight: 600">Field-to-payroll cross-check</span><span style="flex: 999 1 320px">Compares Raken daily logs with the payroll and points to any worker, day or hour that doesn't line up.</span></li>
+      <li style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid #d9d9d9"><span style="flex: 1 1 240px; font-weight: 600">Sub payroll chasing</span><span style="flex: 999 1 320px">Tracks which subcontractors owe certified payrolls for the week and sends the reminders for you.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- HOW IT FITS -->
+<section id="fit" style="max-width: 1280px; margin: 0 auto; padding: 72px 24px 72px; display: flex; flex-wrap: wrap; gap: 24px 56px">
+  <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+    <h2 style="margin: 0; font-weight: 800; font-stretch: 125%; text-transform: uppercase; font-size: clamp(32px, 4.4cqi, 64px); line-height: 0.95">How it fits</h2>
+    <p style="margin: 0; color: #595959">A layer on top of the systems you already run, for a three-person office or a contractor with a full accounting department. Nobody changes how they work.</p>
+  </div>
+  <div style="flex: 999 1 640px; min-width: 0; overflow-x: auto">
+    <table style="width: 100%; min-width: 520px; border-collapse: collapse; border-top: 2px solid #0a0a0a">
+      <thead><tr style="font-size: 13px; color: #595959; text-align: left"><th style="font-weight: 400; padding: 10px 12px 10px 0; width: 26%">Your system</th><th style="font-weight: 400; padding: 10px 12px">What Office Laborer does</th><th style="font-weight: 400; padding: 10px 0 10px 12px">What stays the same</th></tr></thead>
+      <tbody>
+        <tr style="border-top: 1px solid #d9d9d9; vertical-align: top"><td style="padding: 14px 12px 14px 0; font-weight: 600">QuickBooks Online</td><td style="padding: 14px 12px">Reads your vendors and open bills to match invoices</td><td style="padding: 14px 0 14px 12px; color: #595959">Your books and chart of accounts</td></tr>
+        <tr style="border-top: 1px solid #d9d9d9; vertical-align: top"><td style="padding: 14px 12px 14px 0; font-weight: 600">Raken</td><td style="padding: 14px 12px">Reads the week's time entries for certified payroll</td><td style="padding: 14px 0 14px 12px; color: #595959">Crews keep logging the way they do now</td></tr>
+        <tr style="border-top: 1px solid #d9d9d9; vertical-align: top"><td style="padding: 14px 12px 14px 0; font-weight: 600">Email</td><td style="padding: 14px 12px">Reads invoices sent to your AP address as they arrive</td><td style="padding: 14px 0 14px 12px; color: #595959">Vendors send to one address</td></tr>
+        <tr style="border-top: 1px solid #d9d9d9; border-bottom: 1px solid #d9d9d9; vertical-align: top"><td style="padding: 14px 12px 14px 0; font-weight: 600">You</td><td style="padding: 14px 12px">Shows the work, the source and anything that doesn't match</td><td style="padding: 14px 0 14px 12px; color: #595959">You approve every page before it goes out</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<!-- CTA -->
+<section id="tester" style="background: #0a0a0a; color: #ffffff">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 88px 24px 40px; display: flex; flex-direction: column; gap: 28px">
+    <h2 style="margin: 0; font-weight: 800; font-stretch: 125%; text-transform: uppercase; font-size: clamp(40px, 6cqi, 92px); line-height: 0.92; letter-spacing: -0.02em; max-width: 1100px">Test it on your own paperwork.</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px 56px; align-items: flex-end; border-top: 2px solid #ffffff; padding-top: 20px">
+      <p style="flex: 999 1 480px; margin: 0; font-size: 18px; line-height: 1.5; max-width: 640px">I set up every tester by hand. Email me what your office fights with most, invoices or certified payroll, and I'll get you running on your own documents.</p>
+      <a href="mailto:wyattej79@gmail.com?subject=Office%20Laborer%20tester" style="flex: 1 1 280px; background: #ffffff; color: #0a0a0a; text-decoration: none; font-weight: 600; padding: 14px 22px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Email wyattej79@gmail.com</a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 40px; font-size: 13px; color: #d9d9d9">
+      <span>Office Laborer · Wyatte Jerry · Ortonville, Michigan</span>
+      <span>Screens show sample data with made-up names.</span>
+    </div>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
